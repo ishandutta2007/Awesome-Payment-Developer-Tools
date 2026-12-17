@@ -42,6 +42,7 @@ The **Payment Developer Tools** sector sits within the broader **$2.2T+ global p
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
+- [Support](#support)
 - [Disclaimer](#disclaimer)
 
 ---
@@ -105,6 +106,19 @@ Star the repo if you find it useful! ⭐
 **Made for payment engineers, platform architects, and developers evaluating payment developer tooling and open-source payment infrastructure.**
 
 Let's be honest about the gap between proprietary developer tooling and self-hosted payment platforms.
+
+---
+
+## Support ❤️
+
+Thank you for checking out **Awesome Payment Developer Tools**! If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository to show your support
+- 🍴 **Forking** it to create your own curated list
+- 📢 **Sharing** it with fellow developers and payment engineers
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) — every contribution helps maintain and expand this resource
+
+Your support keeps this list up-to-date and useful for the payment developer community!
 
 ---
 
